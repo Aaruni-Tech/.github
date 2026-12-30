@@ -20,7 +20,7 @@
 <p align="center">
   <a href="https://help.syllovo.com"><img alt="Syllovo Help" src="https://img.shields.io/badge/Syllovo%20Help-FE5F01?style=for-the-badge&logo=readthedocs&logoColor=white"></a>
   <!-- help-link:sollovo -->
-  <a href="https://help.udaya.aarunitech.com"><img alt="Udaya Help" src="https://img.shields.io/badge/Udaya%20Help-FE5F01?style=for-the-badge&logo=readthedocs&logoColor=white"></a>
+  <a href="https://udaya.aarunicloud.com"><img alt="Udaya Help" src="https://img.shields.io/badge/Udaya%20Help-FE5F01?style=for-the-badge&logo=readthedocs&logoColor=white"></a>
   <a href="https://help.aarunicloud.com"><img alt="Aaruni Cloud Help" src="https://img.shields.io/badge/Aaruni%20Cloud%20Help-FE5F01?style=for-the-badge&logo=readthedocs&logoColor=white"></a>
 </p>
 
@@ -86,7 +86,7 @@
 <br/>
 ☁ [Aaruni Cloud Help](https://help.aarunicloud.com): guides, API reference and tutorials.
 <br/>
-✨ [Udaya Help](https://help.udaya.aarunitech.com): models, account and privacy guides.
+✨ [Udaya Help](https://udaya.aarunicloud.com): models, account and privacy guides.
 
 <br/>
 
