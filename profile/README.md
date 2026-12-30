@@ -19,7 +19,7 @@
 </p>
 <p align="center">
   <a href="https://help.syllovo.com"><img alt="Syllovo Help" src="https://img.shields.io/badge/Syllovo%20Help-FE5F01?style=for-the-badge&logo=readthedocs&logoColor=white"></a>
-  <!-- help-link:sollovo -->
+  <a href="https://help.sollovo.com"><img alt="Sollovo Help" src="https://img.shields.io/badge/Sollovo%20Help-FE5F01?style=for-the-badge&logo=readthedocs&logoColor=white"></a>
   <a href="https://udaya.aarunicloud.com"><img alt="Udaya Help" src="https://img.shields.io/badge/Udaya%20Help-FE5F01?style=for-the-badge&logo=readthedocs&logoColor=white"></a>
   <a href="https://help.aarunicloud.com"><img alt="Aaruni Cloud Help" src="https://img.shields.io/badge/Aaruni%20Cloud%20Help-FE5F01?style=for-the-badge&logo=readthedocs&logoColor=white"></a>
 </p>
@@ -44,7 +44,7 @@
         <img alt="Sollovo: neural voice studio and speech API. Open sollovo.com" src="https://raw.githubusercontent.com/Aaruni-Tech/.github/main/profile/cards/sollovo-light.svg" width="440">
       </picture>
       </a>
-      <!-- help-link:sollovo --> <!-- pending: Sollovo help portal -->
+      <br/><a href="https://help.sollovo.com">Help · Support</a>
     </td>
   </tr>
   <tr>
@@ -83,6 +83,8 @@
 ## Learn
 
 📘 [Syllovo Help Center](https://help.syllovo.com): public creator handbook with feature guides.
+<br/>
+🎙 [Sollovo Help](https://help.sollovo.com): voices, plans, pronunciation and developer guides.
 <br/>
 ☁ [Aaruni Cloud Help](https://help.aarunicloud.com): guides, API reference and tutorials.
 <br/>
