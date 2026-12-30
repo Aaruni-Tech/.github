@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aaruni-Tech/.github/main/profile/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Aaruni-Tech/.github/main/profile/banner-light.svg">
-    <img alt="Aaruni Tech" src="https://raw.githubusercontent.com/Aaruni-Tech/.github/main/profile/banner-light.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aaruni-Tech/.github/main/profile/banner-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Aaruni-Tech/.github/main/profile/banner-light.png">
+    <img alt="Aaruni Tech" src="https://raw.githubusercontent.com/Aaruni-Tech/.github/main/profile/banner-light.png" width="900">
   </picture>
 </p>
 
@@ -42,7 +42,7 @@
 
 ## Why Aaruni
 
-<table width="100%">
+<table width="900">
   <tr><th align="left" width="28%">Principle</th><th align="left">What it means</th></tr>
   <tr><td><b>One account</b></td><td>A single Aaruni Account signs you in to every product.</td></tr>
   <tr><td><b>No lock-in</b></td><td>Portable <code>acloud.yaml</code> workloads across five cloud targets.</td></tr>
