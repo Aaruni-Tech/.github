@@ -19,8 +19,8 @@
 <p align="center">
   <a href="https://help.syllovo.com"><img alt="Syllovo Help" src="https://img.shields.io/badge/Syllovo%20Help-FE5F01?style=for-the-badge&logo=readthedocs&logoColor=white"></a>
   <!-- help-link:sollovo -->
-  <!-- help-link:udaya -->
-  <!-- help-link:aarunicloud -->
+  <a href="https://help.udaya.aarunitech.com"><img alt="Udaya Help" src="https://img.shields.io/badge/Udaya%20Help-FE5F01?style=for-the-badge&logo=readthedocs&logoColor=white"></a>
+  <a href="https://help.aarunicloud.com"><img alt="Aaruni Cloud Help" src="https://img.shields.io/badge/Aaruni%20Cloud%20Help-FE5F01?style=for-the-badge&logo=readthedocs&logoColor=white"></a>
 </p>
 
 
@@ -45,15 +45,15 @@
       <h3>✨ Udaya</h3>
       <p><b>The Aaruni AI assistant.</b></p>
       <p>AI for course creation, code and voice across Aaruni products. Sign in with your Aaruni Account.</p>
-      <p><a href="mailto:contact@aarunitech.com?subject=Udaya%20support">Support</a></p>
+      <p><a href="https://help.udaya.aarunitech.com">Help</a> · <a href="mailto:contact@aarunitech.com?subject=Udaya%20support">Support</a></p>
       <!-- link:udaya (public URL pending verification) --> <!-- help-link:udaya -->
     </td>
     <td width="25%" valign="top">
       <h3>☁ Aaruni Cloud</h3>
       <p><b>Open multi-cloud infrastructure.</b></p>
       <p>Define a workload once in <code>acloud.yaml</code> and deploy to Aaruni Cloud, AWS, Google Cloud, Azure or Docker.</p>
-      <p><a href="https://aarunicloud.com"><b>aarunicloud.com →</b></a><br/><a href="mailto:contact@aarunitech.com?subject=Aaruni%20Cloud%20support">Support</a></p>
-      <!-- help-link:aarunicloud --> <!-- pending: Aaruni Cloud help portal -->
+      <p><a href="https://aarunicloud.com"><b>aarunicloud.com →</b></a><br/><a href="https://help.aarunicloud.com">Help</a> · <a href="mailto:contact@aarunitech.com?subject=Aaruni%20Cloud%20support">Support</a></p>
+      <!-- help-link:aarunicloud -->
     </td>
   </tr>
 </table>
@@ -72,6 +72,10 @@
 ## Learn
 
 📘 [Syllovo Help Center](https://help.syllovo.com): public creator handbook with feature guides.
+<br/>
+☁ [Aaruni Cloud Help](https://help.aarunicloud.com): guides, API reference and tutorials.
+<br/>
+✨ [Udaya Help](https://help.udaya.aarunitech.com): models, account and privacy guides.
 
 <br/>
 
