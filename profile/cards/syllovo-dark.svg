@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="560" height="190" viewBox="0 0 560 190" role="img" aria-label="Syllovo Studio: Turn expertise into finished courses, slides and video.">
+<defs><clipPath id="c"><rect x="1" y="1" width="558" height="188" rx="16"/></clipPath></defs>
+<rect x="1" y="1" width="558" height="188" rx="16" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
+<rect x="1" y="1" width="8" height="188" fill="#FE5F01" clip-path="url(#c)"/>
+<image x="36" y="36" width="64" height="64" xlink:href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTk2IiBoZWlnaHQ9IjE5NiIgdmlld0JveD0iMCAwIDE5NiAxOTYiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxOTYiIGhlaWdodD0iMTk2IiByeD0iNDUiIGZpbGw9IiNGRTVGMDEiLz4KPGcgY2xpcC1wYXRoPSJ1cmwoI2NsaXAwXzJfMTQpIj4KPHBhdGggZD0iTTE0Ny43NjUgNTcuMDU4MUwxMzIuNzQxIDczLjk1OTRDMTIxLjQ3NCA2My45NDM4IDEwOS41OCA2MC44MTQgOTcuNjg2OCA2Mi4wNjU5Qzg1Ljc5MzIgNjMuMzE3OSA3OC45MDc1IDY4LjMyNTcgODAuMTU5NSA3NC41ODU0QzgxLjQxMTQgODAuMjE5MiA4OC4yOTcxIDgzLjM0OTEgOTkuNTY0NyA4Ny43MzA5TDExNy4wOTIgOTQuNjE2NkMxMzYuNDk3IDEwMi4xMjggMTQ2LjUxMyAxMTIuNzcgMTQ0LjYzNSAxMjcuMTY3QzE0Mi43NTcgMTQ0LjY5NSAxMjUuODU2IDE1NS4zMzYgMTAzLjk0NyAxNTUuOTYyQzgyLjAzNzQgMTU2LjU4OCA2Mi4wMDYyIDE0OC40NSA0OC4yMzQ3IDEzNS4zMDVMNjMuODg0MSAxMTcuMTUyQzc1LjE1MTcgMTI3Ljc5MyA4OS41NDkxIDEzNC4wNTMgMTAyLjY5NSAxMzMuNDI3QzExMy45NjIgMTMyLjgwMSAxMjEuNDc0IDEyOS4wNDUgMTIxLjQ3NCAxMjMuNDExQzEyMS40NzQgMTE3Ljc3OCAxMTQuNTg4IDExNC4wMjIgMTAzLjk0NyAxMDkuNjRMODUuMTY3MyAxMDIuMTI4QzY1Ljc2MiA5NC42MTY2IDU1LjEyMDUgODQuNjAxIDU2LjM3MjQgNjkuNTc3NkM1Ny42MjQ0IDUyLjA1MDMgNzQuNTI1NyA0MC43ODI4IDk2LjQzNDggNDAuMTU2OEMxMTcuMDkyIDM4LjkwNDkgMTM1LjI0NSA0NS4xNjQ2IDE0Ny43NjUgNTcuMDU4MVoiIGZpbGw9IiMxMTE4MjciLz4KPC9nPgo8ZGVmcz4KPGNsaXBQYXRoIGlkPSJjbGlwMF8yXzE0Ij4KPHJlY3Qgd2lkdGg9Ijk5LjUzIiBoZWlnaHQ9IjExNiIgZmlsbD0id2hpdGUiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ4LjIzNDcgNDApIi8+CjwvY2xpcFBhdGg+CjwvZGVmcz4KPC9zdmc+Cg=="/>
+<g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="120" y="62" font-size="26" font-weight="700" fill="#F0F6FC">Syllovo Studio</text>
+<text x="120" y="92" font-size="16" fill="#B6C0CC">Turn expertise into finished</text>
+<text x="120" y="114" font-size="16" fill="#B6C0CC">courses, slides and video.</text>
+<text x="36" y="160" font-size="15" font-weight="700" fill="#F0F6FC">syllovo.com</text></g>
+<path d="M508 148h28M526 138l10 10-10 10" fill="none" stroke="#FE5F01" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

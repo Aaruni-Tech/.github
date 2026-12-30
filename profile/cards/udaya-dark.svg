@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="560" height="190" viewBox="0 0 560 190" role="img" aria-label="Udaya: The Aaruni AI assistant for courses, code and voice.">
+<defs><clipPath id="c"><rect x="1" y="1" width="558" height="188" rx="16"/></clipPath></defs>
+<rect x="1" y="1" width="558" height="188" rx="16" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
+<rect x="1" y="1" width="8" height="188" fill="#6D28D9" clip-path="url(#c)"/>
+<image x="36" y="36" width="64" height="64" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJVZGF5YSI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiM2RDI4RDkiLz48cGF0aCBkPSJNMjAgMTZ2MjBhMTIgMTIgMCAwIDAgMjQgMFYxNmgtN3YyMGE1IDUgMCAwIDEtMTAgMFYxNnoiIGZpbGw9IiNGRkZGRkYiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjUwIiByPSIwIiBmaWxsPSIjRkU1RjAxIi8+PHBhdGggZD0iTTE0IDUyaDM2IiBzdHJva2U9IiNGRTVGMDEiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9zdmc+Cg=="/>
+<g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="120" y="62" font-size="26" font-weight="700" fill="#F0F6FC">Udaya</text>
+<text x="120" y="92" font-size="16" fill="#B6C0CC">The Aaruni AI assistant for</text>
+<text x="120" y="114" font-size="16" fill="#B6C0CC">courses, code and voice.</text>
+<text x="36" y="160" font-size="15" font-weight="700" fill="#F0F6FC">Coming soon</text></g>
+
+</svg>
