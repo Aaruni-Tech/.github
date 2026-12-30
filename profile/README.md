@@ -42,13 +42,14 @@
 
 ## Why Aaruni
 
-| | |
-| :-- | :-- |
-| **One account** | A single Aaruni Account signs you in to every product. |
-| **No lock-in** | Portable `acloud.yaml` workloads across five cloud targets. |
-| **Broadcast quality** | 1080p video and narration mastered at -20.5 LUFS. |
-| **Consent and isolation** | Tenant credit pools and private voice vaults. |
-| **White-first design** | High-contrast clarity on desktop and mobile. |
+<table width="100%">
+  <tr><th align="left" width="28%">Principle</th><th align="left">What it means</th></tr>
+  <tr><td><b>One account</b></td><td>A single Aaruni Account signs you in to every product.</td></tr>
+  <tr><td><b>No lock-in</b></td><td>Portable <code>acloud.yaml</code> workloads across five cloud targets.</td></tr>
+  <tr><td><b>Broadcast quality</b></td><td>1080p video and narration mastered at -20.5 LUFS.</td></tr>
+  <tr><td><b>Consent and isolation</b></td><td>Tenant credit pools and private voice vaults.</td></tr>
+  <tr><td><b>White-first design</b></td><td>High-contrast clarity on desktop and mobile.</td></tr>
+</table>
 
 ## Learn
 
