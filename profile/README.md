@@ -9,33 +9,51 @@
 <h3 align="center">AI product suite for creators, educators and engineering teams.<br/>One Aaruni Account for every product.</h3>
 
 <p align="center">
-  <a href="https://aarunitech.com"><img alt="aarunitech.com" src="https://img.shields.io/badge/aarunitech.com-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-  <a href="https://syllovo.com"><img alt="Syllovo Studio" src="https://img.shields.io/badge/Syllovo%20Studio-FE5F01?style=for-the-badge"></a>
+  <a href="https://aarunitech.com"><img alt="Website" src="https://img.shields.io/badge/Website-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://syllovo.com"><img alt="Syllovo" src="https://img.shields.io/badge/Syllovo-FE5F01?style=for-the-badge"></a>
   <a href="https://sollovo.com"><img alt="Sollovo" src="https://img.shields.io/badge/Sollovo-0F172A?style=for-the-badge"></a>
   <a href="https://aarunicloud.com"><img alt="Aaruni Cloud" src="https://img.shields.io/badge/Aaruni%20Cloud-FE5F01?style=for-the-badge"></a>
+  <a href="mailto:contact@aarunitech.com"><img alt="Contact" src="https://img.shields.io/badge/Contact-0F172A?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <!-- link:udaya (Udaya badge goes here once a public URL is verified) -->
+</p>
+<p align="center">
+  <a href="https://help.syllovo.com"><img alt="Syllovo Help" src="https://img.shields.io/badge/Syllovo%20Help-FE5F01?style=for-the-badge&logo=readthedocs&logoColor=white"></a>
+  <!-- help-link:sollovo -->
+  <!-- help-link:udaya -->
+  <!-- help-link:aarunicloud -->
 </p>
 
-## Our products
 
+## Our products
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="25%" valign="top">
       <h3>🎬 Syllovo Studio</h3>
       <p><b>Course and video studio.</b></p>
-      <p>Turn expertise into a course: build lessons, design slide decks and coding walkthroughs, and cut a short vertical trailer for your course.</p>
-      <p><a href="https://syllovo.com"><b>syllovo.com →</b></a></p>
+      <p>Turn expertise into a course: lessons, slide decks, coding walkthroughs and short trailers.</p>
+      <p><a href="https://syllovo.com"><b>syllovo.com →</b></a><br/><a href="https://help.syllovo.com">Help</a> · <a href="mailto:contact@aarunitech.com?subject=Syllovo%20support">Support</a></p>
+      <!-- help-link:syllovo (live) -->
     </td>
-    <td width="33%" valign="top">
-      <h3>🎙️ Sollovo</h3>
+    <td width="25%" valign="top">
+      <h3>🎙 Sollovo</h3>
       <p><b>Neural voice studio and speech API.</b></p>
-      <p>Narration for courses, demos and stories, with reusable W3C .pls pronunciation dictionaries for names and technical terms.</p>
-      <p><a href="https://sollovo.com"><b>sollovo.com →</b></a></p>
+      <p>Narration for courses, demos and stories, with reusable pronunciation dictionaries.</p>
+      <p><a href="https://sollovo.com"><b>sollovo.com →</b></a><br/><a href="mailto:contact@aarunitech.com?subject=Sollovo%20support">Support</a></p>
+      <!-- help-link:sollovo --> <!-- pending: Sollovo help portal -->
     </td>
-    <td width="33%" valign="top">
-      <h3>☁️ Aaruni Cloud</h3>
+    <td width="25%" valign="top">
+      <h3>✨ Udaya</h3>
+      <p><b>The Aaruni AI assistant.</b></p>
+      <p>AI for course creation, code and voice across Aaruni products. Sign in with your Aaruni Account.</p>
+      <p><a href="mailto:contact@aarunitech.com?subject=Udaya%20support">Support</a></p>
+      <!-- link:udaya (public URL pending verification) --> <!-- help-link:udaya -->
+    </td>
+    <td width="25%" valign="top">
+      <h3>☁ Aaruni Cloud</h3>
       <p><b>Open multi-cloud infrastructure.</b></p>
-      <p>Define a workload once in <code>acloud.yaml</code> and deploy to Aaruni Cloud, AWS, Google Cloud, Azure or Docker. Zero-egress storage, compute, voice and an AI assistant.</p>
-      <p><a href="https://aarunicloud.com"><b>aarunicloud.com →</b></a></p>
+      <p>Define a workload once in <code>acloud.yaml</code> and deploy to Aaruni Cloud, AWS, Google Cloud, Azure or Docker.</p>
+      <p><a href="https://aarunicloud.com"><b>aarunicloud.com →</b></a><br/><a href="mailto:contact@aarunitech.com?subject=Aaruni%20Cloud%20support">Support</a></p>
+      <!-- help-link:aarunicloud --> <!-- pending: Aaruni Cloud help portal -->
     </td>
   </tr>
 </table>
@@ -53,11 +71,11 @@
 
 ## Learn
 
-📘 [Syllovo Wiki and Manual](https://wiki.syllovo.com): public creator handbook with feature guides.
+📘 [Syllovo Help Center](https://help.syllovo.com): public creator handbook with feature guides.
 
 <br/>
 
 <p align="center">
-  <a href="https://aarunitech.com">Aaruni Tech</a> · <a href="https://syllovo.com">Syllovo Studio</a> · <a href="https://sollovo.com">Sollovo</a> · <a href="https://aarunicloud.com">Aaruni Cloud</a><br/>
+  <a href="https://aarunitech.com">Aaruni Tech</a> · <a href="https://syllovo.com">Syllovo Studio</a> · <a href="https://sollovo.com">Sollovo</a> · <a href="https://aarunicloud.com">Aaruni Cloud</a> · <a href="mailto:contact@aarunitech.com">Contact</a><br/>
   <sub>© 2026 Aaruni Tech</sub>
 </p>
