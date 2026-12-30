@@ -14,7 +14,8 @@
   <a href="https://sollovo.com"><img alt="Sollovo" src="https://img.shields.io/badge/Sollovo-0F172A?style=for-the-badge"></a>
   <a href="https://aarunicloud.com"><img alt="Aaruni Cloud" src="https://img.shields.io/badge/Aaruni%20Cloud-FE5F01?style=for-the-badge"></a>
   <a href="mailto:contact@aarunitech.com"><img alt="Contact" src="https://img.shields.io/badge/Contact-0F172A?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <!-- link:udaya (Udaya badge goes here once a public URL is verified) -->
+  <a href="https://udaya.aarunicloud.com"><img alt="Udaya" src="https://img.shields.io/badge/Udaya-6D28D9?style=for-the-badge"></a>
+  <!-- link:udaya -->
 </p>
 <p align="center">
   <a href="https://help.syllovo.com"><img alt="Syllovo Help" src="https://img.shields.io/badge/Syllovo%20Help-FE5F01?style=for-the-badge&logo=readthedocs&logoColor=white"></a>
@@ -48,11 +49,13 @@
   </tr>
   <tr>
     <td align="center" valign="top">
+      <a href="https://udaya.aarunicloud.com">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aaruni-Tech/.github/main/profile/cards/udaya-dark.svg">
-        <img alt="Udaya: the Aaruni AI assistant (coming soon)" src="https://raw.githubusercontent.com/Aaruni-Tech/.github/main/profile/cards/udaya-light.svg" width="440">
+        <img alt="Udaya: the AI from Aaruni Tech, six models for invited accounts. Open udaya.aarunicloud.com" src="https://raw.githubusercontent.com/Aaruni-Tech/.github/main/profile/cards/udaya-light.svg" width="440">
       </picture>
-      <!-- link:udaya (public URL pending verification) --> <!-- help-link:udaya -->
+      </a>
+      <!-- link:udaya --> <!-- help-link:udaya -->
     </td>
     <td align="center" valign="top">
       <a href="https://aarunicloud.com">
