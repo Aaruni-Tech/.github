@@ -27,32 +27,40 @@
 ## Our products
 <table>
   <tr>
-    <td width="25%" valign="top">
-      <h3>🎬 Syllovo Studio</h3>
-      <p><b>Course and video studio.</b></p>
-      <p>Turn expertise into a course: lessons, slide decks, coding walkthroughs and short trailers.</p>
-      <p><a href="https://syllovo.com"><b>syllovo.com →</b></a><br/><a href="https://help.syllovo.com">Help</a> · <a href="mailto:contact@aarunitech.com?subject=Syllovo%20support">Support</a></p>
+    <td align="center" valign="top">
+      <a href="https://syllovo.com">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aaruni-Tech/.github/main/profile/cards/syllovo-dark.svg">
+        <img alt="Syllovo Studio: course and video studio. Open syllovo.com" src="https://raw.githubusercontent.com/Aaruni-Tech/.github/main/profile/cards/syllovo-light.svg" width="440">
+      </picture>
+      </a>
       <!-- help-link:syllovo (live) -->
     </td>
-    <td width="25%" valign="top">
-      <h3>🎙 Sollovo</h3>
-      <p><b>Neural voice studio and speech API.</b></p>
-      <p>Narration for courses, demos and stories, with reusable pronunciation dictionaries.</p>
-      <p><a href="https://sollovo.com"><b>sollovo.com →</b></a><br/><a href="mailto:contact@aarunitech.com?subject=Sollovo%20support">Support</a></p>
+    <td align="center" valign="top">
+      <a href="https://sollovo.com">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aaruni-Tech/.github/main/profile/cards/sollovo-dark.svg">
+        <img alt="Sollovo: neural voice studio and speech API. Open sollovo.com" src="https://raw.githubusercontent.com/Aaruni-Tech/.github/main/profile/cards/sollovo-light.svg" width="440">
+      </picture>
+      </a>
       <!-- help-link:sollovo --> <!-- pending: Sollovo help portal -->
     </td>
-    <td width="25%" valign="top">
-      <h3>✨ Udaya</h3>
-      <p><b>The Aaruni AI assistant.</b></p>
-      <p>AI for course creation, code and voice across Aaruni products. Sign in with your Aaruni Account.</p>
-      <p><a href="https://help.udaya.aarunitech.com">Help</a> · <a href="mailto:contact@aarunitech.com?subject=Udaya%20support">Support</a></p>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aaruni-Tech/.github/main/profile/cards/udaya-dark.svg">
+        <img alt="Udaya: the Aaruni AI assistant (coming soon)" src="https://raw.githubusercontent.com/Aaruni-Tech/.github/main/profile/cards/udaya-light.svg" width="440">
+      </picture>
       <!-- link:udaya (public URL pending verification) --> <!-- help-link:udaya -->
     </td>
-    <td width="25%" valign="top">
-      <h3>☁ Aaruni Cloud</h3>
-      <p><b>Open multi-cloud infrastructure.</b></p>
-      <p>Define a workload once in <code>acloud.yaml</code> and deploy to Aaruni Cloud, AWS, Google Cloud, Azure or Docker.</p>
-      <p><a href="https://aarunicloud.com"><b>aarunicloud.com →</b></a><br/><a href="https://help.aarunicloud.com">Help</a> · <a href="mailto:contact@aarunitech.com?subject=Aaruni%20Cloud%20support">Support</a></p>
+    <td align="center" valign="top">
+      <a href="https://aarunicloud.com">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aaruni-Tech/.github/main/profile/cards/aarunicloud-dark.svg">
+        <img alt="Aaruni Cloud: open multi-cloud infrastructure. Open aarunicloud.com" src="https://raw.githubusercontent.com/Aaruni-Tech/.github/main/profile/cards/aarunicloud-light.svg" width="440">
+      </picture>
+      </a>
       <!-- help-link:aarunicloud -->
     </td>
   </tr>

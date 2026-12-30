@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="560" height="190" viewBox="0 0 560 190" role="img" aria-label="Sollovo: Neural voice studio and speech API for narration.">
+<defs><clipPath id="c"><rect x="1" y="1" width="558" height="188" rx="16"/></clipPath></defs>
+<rect x="1" y="1" width="558" height="188" rx="16" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
+<rect x="1" y="1" width="8" height="188" fill="#FE5F01" clip-path="url(#c)"/>
+<image x="36" y="36" width="64" height="64" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iOCIgZmlsbD0iI0ZFNUYwMSIvPjxwYXRoIGQ9Ik0xMy41IDdMNy41IDIzaDMuNGwxLjMtMy44aDUuNmwxLjMgMy44aDMuNEwxNi41IDdoLTN6bS0uMyA5LjRMMTUgMTFsMS44IDUuNGgtMy42eiIgZmlsbD0iI0ZGRkZGRiIvPjxyZWN0IHg9IjIzLjUiIHk9IjExIiB3aWR0aD0iMi4yIiBoZWlnaHQ9IjEwIiByeD0iMS4xIiBmaWxsPSIjRkZGRkZGIiBmaWxsLW9wYWNpdHk9IjAuOTIiLz48cmVjdCB4PSIyNyIgeT0iMTMuNSIgd2lkdGg9IjIiIGhlaWdodD0iNSIgcng9IjEiIGZpbGw9IiNGRkZGRkYiIGZpbGwtb3BhY2l0eT0iMC43NSIvPjwvc3ZnPg=="/>
+<g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="120" y="62" font-size="26" font-weight="700" fill="#F0F6FC">Sollovo</text>
+<text x="120" y="92" font-size="16" fill="#B6C0CC">Neural voice studio and speech</text>
+<text x="120" y="114" font-size="16" fill="#B6C0CC">API for narration.</text>
+<text x="36" y="160" font-size="15" font-weight="700" fill="#F0F6FC">sollovo.com</text></g>
+<path d="M508 148h28M526 138l10 10-10 10" fill="none" stroke="#FE5F01" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
