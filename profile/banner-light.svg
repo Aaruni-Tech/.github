@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Aaruni Tech">
+<defs><pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#F1F5F9" stroke-width="1"/></pattern>
+<linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#FE5F01" stop-opacity="0"/><stop offset=".5" stop-color="#FE5F01"/><stop offset="1" stop-color="#FE5F01" stop-opacity="0"/></linearGradient></defs>
+<rect width="1280" height="320" fill="#FFFFFF"/><rect width="1280" height="320" fill="url(#g)"/>
+<rect y="316" width="1280" height="4" fill="url(#a)"/>
+<g transform="translate(537.7 28.0) scale(0.2)"><path d="M512 160 583 320 416 687H527L344 863H192Z" fill="#0F172A"/><path d="M617 392 831 863H671L537 567Z" fill="#FE5F01"/></g>
+<text x="640" y="228" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-1" fill="#0F172A">Aaruni Tech</text>
+<text x="640" y="270" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="20" fill="#475569">Syllovo Studio  ·  Sollovo  ·  Aaruni Cloud</text>
+</svg>
